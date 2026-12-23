@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Character Images</title>
+</head>
+<body>
+  <h1>Character Images</h1>
+  <p>Image hosting for Charap.</p>
+</body>
+</html>
